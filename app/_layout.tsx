@@ -1,13 +1,14 @@
 import { Stack } from "expo-router";
-import { StatusBar } from "expo-status-bar";
+import { StatusBar } from "react-native";
 
 export default function RootLayout() {
   return (
     <>
       <Stack>
-        <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+        <Stack.Screen name="tabs" options={{ headerShown: false }} />
       </Stack>
-      <StatusBar style="light" />
+      <StatusBar barStyle="light-content" />
     </>
+
   );
 }
